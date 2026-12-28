@@ -1,0 +1,9 @@
+$primary: #0f766e;
+$body-bg: #f8fafc;
+
+@import "bootstrap/scss/bootstrap";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+@import "datatables.net-bs5/css/dataTables.bootstrap5.css";
+
+.card { border-color: #e2e8f0; }
+.stat-number { font-size: 2rem; font-weight: 700; color: $primary; }
