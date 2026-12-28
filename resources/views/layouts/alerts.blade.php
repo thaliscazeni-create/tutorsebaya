@@ -1,0 +1,18 @@
+@foreach (['success' => 'success', 'error' => 'danger'] as $key => $color)
+    @if (session($key))
+        <div class="alert alert-{{ $color }} alert-dismissible fade show">
+            {{ session($key) }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    @endif
+@endforeach
+
+@if ($errors->any())
+    <div class="alert alert-danger">
+        <ul class="mb-0">
+            @foreach ($errors->all() as $error)
+                <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+@endif
