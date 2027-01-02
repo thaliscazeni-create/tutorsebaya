@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'after' => ':Attribute harus setelah :date.',
+    'between' => ['numeric' => ':Attribute harus antara :min dan :max.'],
+    'confirmed' => 'Konfirmasi :attribute tidak sama.',
+    'current_password' => 'Kata sandi lama salah.',
+    'date_format' => 'Format :attribute tidak sesuai.',
+    'digits_between' => ':Attribute harus :min sampai :max digit angka.',
+    'email' => 'Isi :attribute dengan format email yang benar.',
+    'ends_with' => ':Attribute harus berakhiran :values.',
+    'exists' => ':Attribute yang dipilih tidak ada.',
+    'file' => ':Attribute harus berupa file.',
+    'in' => 'Pilihan :attribute tidak valid.',
+    'integer' => ':Attribute harus berupa angka bulat.',
+    'max' => ['string' => ':Attribute maksimal :max karakter.', 'file' => 'Ukuran :attribute maksimal :max KB.', 'numeric' => ':Attribute maksimal :max.'],
+    'mimes' => ':Attribute harus berformat :values.',
+    'min' => ['string' => ':Attribute minimal :min karakter.', 'numeric' => ':Attribute minimal :min.'],
+    'password' => ['letters' => ':Attribute harus mengandung huruf.', 'numbers' => ':Attribute harus mengandung angka.'],
+    'regex' => 'Format :attribute tidak sesuai.',
+    'required' => ':Attribute harus diisi.',
+    'string' => ':Attribute harus berupa teks.',
+    'unique' => ':Attribute sudah terdaftar.',
+    'uploaded' => ':Attribute gagal diunggah. Periksa ukuran filenya.',
+    'url' => ':Attribute harus berupa URL yang benar.',
+
+    'attributes' => [
+        'name' => 'nama', 'study_program' => 'program studi', 'batch_year' => 'angkatan', 'phone' => 'nomor WhatsApp',
+        'password' => 'kata sandi', 'current_password' => 'kata sandi lama', 'grade' => 'nilai',
+        'transcript' => 'bukti transkrip', 'course_id' => 'mata kuliah', 'code' => 'kode', 'day' => 'hari',
+        'start_time' => 'jam mulai', 'end_time' => 'jam selesai', 'location' => 'lokasi atau link',
+        'topic' => 'topik', 'notes' => 'catatan', 'slot' => 'jadwal', 'material' => 'materi', 'reason' => 'alasan',
+        'comment' => 'komentar',
+    ],
+];

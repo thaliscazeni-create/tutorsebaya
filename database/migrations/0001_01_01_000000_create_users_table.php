@@ -6,15 +6,18 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
             $table->string('name');
             $table->string('email')->unique();
+            $table->string('nim', 20)->nullable()->unique();
+            $table->string('study_program')->nullable();
+            $table->unsignedSmallInteger('batch_year')->nullable();
+            $table->string('phone', 20)->nullable();
+            $table->text('bio')->nullable();
+            $table->string('role', 20)->default('mahasiswa'); // mahasiswa | admin
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->rememberToken();
@@ -37,9 +40,6 @@ return new class extends Migration
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('users');
